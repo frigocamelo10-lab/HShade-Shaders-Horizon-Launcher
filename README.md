@@ -17,13 +17,15 @@ New vibrant shaders for minecraft RUST client based (Horion Launcher)
 
 --SSAO
 
+--Volumetric clouds
+
 --And more.
 
 # Shader pack developed in Horizon Launcher for Android. If you encounter any errors on PC, please let us know.
 
-# Shaderpack version:1.2.0 | 120 | 1.12
+# Shaderpack version:1.2.0 | 1.3.0
 
-# NEW VERSION: 1.3.0 | 130 | 1.13
+# NEW VERSION: 1.4.0
 
 For mobile users, it is recommended to use the Vulkan compatible renderer.
 
