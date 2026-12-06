@@ -34,5 +34,4 @@ This project is just starting and there aren't many innovations yet.
 # New shaderpack logo
 # ARR Licence (All Rights Reserved) Authorized access for administrators and the creator of Horizon Launcher. 
 
-<img width="256" height="256" alt="HShade 130 Logo" src="https://github.com/user-attachments/assets/3ace670a-60da-468a-b9fc-57a836658c53" />
-
+<img width="512" height="512" alt="HS 140B1 logo" src="https://github.com/user-attachments/assets/7311cdc9-8ada-47c2-a0e9-a24606854e4a" />
